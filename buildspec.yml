@@ -2,12 +2,12 @@ version: 0.2
 
 env:
   variables:
-    AWS_ACCOUNT_ID: "289857919920"
-    REPOSITORY_NAME: "website"
+    AWS_ACCOUNT_ID: "065240057591"
+    REPOSITORY_NAME: "ecs-project"
     CONTAINER_NAME: "website"
-    CLUSTER_NAME: "websitecluster"
+    CLUSTER_NAME: "eks-cluster"
     AWS_DEFAULT_REGION: "ap-south-1"
-    IMAGE_TAG: "latest"
+    IMAGE_TAG: "v2"
 phases:
   pre_build:
     commands:
